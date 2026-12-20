@@ -82,3 +82,5 @@ TWILIO_FROM_NUMBER = os.environ.get("TWILIO_FROM_NUMBER")
 
 LOGGING = {"version": 1, "handlers": {"console": {"class": "logging.StreamHandler"}},
            "loggers": {"shops": {"handlers": ["console"], "level": "INFO"}}}
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+CSRF_TRUSTED_ORIGINS = [o for o in os.environ.get("CSRF_TRUSTED_ORIGINS", "").split(",") if o]
