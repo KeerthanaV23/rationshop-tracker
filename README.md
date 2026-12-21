@@ -44,7 +44,6 @@ Families go to the ration shop and find out on arrival that rice, sugar or dal i
 
 ## Screenshots
 
-> Add your screenshots to `docs/screenshots/` with these names.
 
 | Card holder | Token and queue | Owner dashboard | Stock register |
 |---|---|---|---|
